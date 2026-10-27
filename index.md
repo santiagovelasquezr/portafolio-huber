@@ -29,7 +29,8 @@ Prenda que mide la calidad del aire que respira el usuario y le avisa, en el mom
 |---|---|
 | [Análisis de entrevistas e insights](05-01-insights.md) | Entrevistas, post-its, clusters, insights y oportunidades |
 | [Problema y estado del arte](05-02-estado-del-arte.md) | Delimitación, evidencia, soluciones existentes y análisis crítico |
-| [Diseño de la prenda](05-04-diseno-prenda.md) | Prototipo en tela cruda, ficha técnica, patrón y propuestas de color |
+| [Diseño de la prenda y carcasas](05-04-diseno-prenda.md) | Prototipo en tela cruda, ficha técnica, patrón, propuestas de color y carcasas de los módulos |
+| [Pruebas del prototipo](05-05-pruebas.md) | Tres etapas de validación en video y mediciones de campo |
 | [Cronograma y rol de participación](05-03-cronograma.md) | Actividades por sesión y entregas de la página web |
 
 ---

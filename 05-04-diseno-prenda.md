@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Diseño de la prenda
+title: Diseño de la prenda y carcasas
 nav_order: 4
 ---
 
@@ -55,7 +55,39 @@ Tres variantes sobre la misma base —olivo, camel y café oscuro— con la posi
 
 ---
 
-## 6. Pendientes de esta etapa
+## 6. Carcasas de los módulos
+
+Responsable: **Alex Bustillos**.
+
+![Carcasas del chaleco: módulo sensor y módulo de baterías](assets/img/carcasas-chaleco.jpg)
+
+El sistema se reparte en **dos cajas unidas por un cable plano**, centrado en ambas y con salida por la parte superior.
+
+### Caja 1 — Módulo sensor · 110 × 65 × 35 mm
+
+| Elemento | Función |
+|---|---|
+| Entrada de aire superior | Admisión del SEN55 |
+| Rejilla lateral | Salida de aire |
+| Ventana longitudinal | Barra NeoPixel |
+| Botón frontal | Reconocimiento de alerta (opcional) |
+
+El SEN55 aspira aire con ventilador propio, así que **entrada y salida deben quedar libres**: ninguna de las dos puede quedar cubierta por la tela ni por el cuerpo del usuario.
+
+### Caja 2 — Módulo de baterías · 105 × 75 × 18 mm
+
+Perfil delgado para apoyarse plano contra la espalda, con **tapa de acceso** a la batería para carga y reemplazo sin desmontar la prenda.
+
+### Ajustes pendientes sobre este diseño
+
+- [ ] La versión actual del circuito usa **dos barras NeoPixel**, no una. Hay que ampliar la ventana o dividirla en dos.
+- [ ] Verificar que la ventana no atenúe los LED: ya se detectó **baja visibilidad a la luz del día**.
+- [ ] Definir la sujeción a la prenda de modo que ambas cajas sean **desmontables para el lavado**.
+- [ ] Confirmar que el perfil de 35 mm de la Caja 1 no estorbe al agacharse o cargar.
+
+---
+
+## 7. Pendientes de esta etapa
 
 - [ ] Definir tela definitiva y verificar su resistencia al uso en exterior
 - [ ] Resolver módulos **desmontables** para permitir el lavado de la prenda
