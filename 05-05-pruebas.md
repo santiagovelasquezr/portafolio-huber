@@ -178,3 +178,8 @@ Es la demostración directa de los insights **I1** y **I2**: la exposición no s
 - ☑ **Visibilidad de los LED a la luz del día** — brillo adaptativo por firmware
 - ☑ **Ventana para dos barras NeoPixel** en la carcasa
 - ☑ **Ventilación del sensor sin dejarlo expuesto** — panel de malla en la bolsa del pecho
+
+---
+
+## Siguiente sección
+[Electrónica y PCB](05-06-electronica.md)

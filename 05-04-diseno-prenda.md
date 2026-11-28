@@ -138,4 +138,4 @@ Perfil delgado para apoyarse plano contra la espalda, con **tapa de acceso** a l
 ---
 
 ## Siguiente sección
-[Cronograma y rol de participación](05-03-cronograma.md)
+[Pruebas del prototipo](05-05-pruebas.md)
