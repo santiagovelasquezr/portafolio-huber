@@ -31,7 +31,7 @@ La bolsa del pecho no es una bolsa cerrada: lleva un **panel de malla** en el co
 - ☑ **El SEN55 respira.** El sensor aspira aire con ventilador propio; la malla deja pasar el flujo sin que la tela cubra la entrada
 - ☑ **Los LED se ven.** La luz atraviesa la malla sin necesidad de una ventana rígida que pudiera romperse o engancharse
 
-Era el conflicto que teníamos pendiente —ventilación contra protección, visibilidad contra integración— y se resolvió con un solo elemento de la prenda, no con una pieza más de electrónica.
+Era el conflicto central del diseño —ventilación contra protección, visibilidad contra integración— y se resolvió con un solo elemento de la prenda, no con una pieza más de electrónica.
 
 ![El chaleco en uso: los LED verdes indican aire aceptable](assets/img/chaleco-final-usuario.jpeg)
 
@@ -128,12 +128,14 @@ Perfil delgado para apoyarse plano contra la espalda, con **tapa de acceso** a l
 
 ---
 
-## 8. Pendientes de esta etapa
+## 8. Líneas de continuación
 
-- [ ] Definir la sujeción de modo que ambas cajas sean **desmontables para el lavado**
-- [ ] Confirmar que el perfil de 35 mm de la Caja 1 no estorbe al agacharse o cargar
-- [ ] Verificar la resistencia de la tela al uso prolongado en exterior
-- [ ] Definir rango de tallas
+El prototipo entregado resuelve el ciclo completo de sensado, aviso y autonomía. Llevarlo a producción abre cuatro frentes:
+
+- **Módulos desmontables** para permitir el lavado de la prenda sin retirar la electrónica pieza por pieza
+- **Ergonomía del perfil de 35 mm** de la Caja 1 bajo esfuerzo sostenido: agacharse, cargar, apoyarse
+- **Resistencia de la tela** al uso prolongado en exterior, con exposición a sol y lluvia
+- **Escalado de tallas** a partir del patrón único actual
 
 ---
 

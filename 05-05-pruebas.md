@@ -38,7 +38,7 @@ Cuatro etapas de validación del sistema de sensado y aviso. Cada una corrigió 
 
 **Qué aprendimos:** el sensor necesita **cerca de 20 minutos** para estabilizarse al cambiar de ambiente. La primera lectura al salir marcó 49 µg/m³ y descendió de forma continua hasta asentarse en ~15. **El valor inicial sobreestimaba el real por un factor de tres.**
 
-**Problema nuevo detectado:** a pleno sol los LED **casi no se distinguen** con el brillo actual. Queda pendiente resolver la visibilidad diurna, que es la condición real de uso.
+**Problema nuevo detectado:** a pleno sol los LED **casi no se distinguen** con el brillo fijo de esta etapa. La visibilidad diurna es la condición real de uso, y se resolvió más adelante con brillo adaptativo (Etapa 4).
 
 ---
 
@@ -165,13 +165,15 @@ Es la demostración directa de los insights **I1** y **I2**: la exposición no s
 
 ## Limitaciones reconocidas
 
-- [ ] Los índices COV y NOx de Sensirion son **relativos a una línea base móvil**, no concentraciones. No pueden compararse con una norma ni integrarse como dosis.
-- [ ] El MICS-5524 **no está calibrado a ppm**; entrega un delta de voltaje respecto a su propia base.
-- [ ] El presupuesto de dosis se apoya en una **guía de salud pública ambiental**, no en un límite ocupacional legal.
-- [ ] No se mide **ozono**, contaminante dominante en las contingencias del Valle de México.
-- [ ] Falta validar el canal de **NOx** con una fuente real y hacer pruebas de control negativo.
-- [ ] El umbral de **pico local de partículas es absoluto**, no relativo. Calibrado contra 15–27 µg/m³, tuvo que subirse cuando el ambiente amaneció en 60. La implementación correcta es una **línea base móvil**, como la que usa Sensirion para su índice de COV.
-- [ ] No se midió un **ciclo completo de descarga** de extremo a extremo; la autonomía se extrapola de la pendiente observada.
+Lo que el sistema **no** puede afirmar, y por qué:
+
+- Los índices COV y NOx de Sensirion son **relativos a una línea base móvil**, no concentraciones. No pueden compararse con una norma ni integrarse como dosis.
+- El MICS-5524 **no está calibrado a ppm**; entrega un delta de voltaje respecto a su propia base.
+- El presupuesto de dosis se apoya en una **guía de salud pública ambiental**, no en un límite ocupacional legal.
+- No se mide **ozono**, contaminante dominante en las contingencias del Valle de México.
+- El canal de **NOx** no se validó con una fuente real ni con pruebas de control negativo.
+- El umbral de **pico local de partículas es absoluto**, no relativo. Calibrado contra 15–27 µg/m³, tuvo que subirse cuando el ambiente amaneció en 60. La implementación correcta es una **línea base móvil**, como la que usa Sensirion para su índice de COV.
+- La autonomía se obtuvo de la **pendiente de descarga observada**, no de un ciclo completo medido de extremo a extremo.
 
 ### Resuelto desde la versión anterior
 
